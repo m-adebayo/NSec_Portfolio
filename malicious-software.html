@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title> Week 4 | NSSec Portfolio </title>
+</head>
+<body>
+<header>
+    <a href="index.html"><img class= "logo" src="img/logo.png" alt=""></a>
+    <nav>
+        <ul class="navbar">
+        <li> <a href="index.html"> Home </a></li>
+        <li> <a href="profile.html"> Profile Activities </a></li>
+        <div class ="dropdown">
+            <button class="dropdown-button"> Course Content
+            </button>
+            <div class="dropdown-content">
+                <a href="introduction-to-computer-security.html">Introduction to Computer Security</a>
+                <a href="network-security-fundamentals.html">Network Security Fundamentals</a>
+                <a href="authentication.html">Authentication & Access Control</a>
+                <a href="malicious-software.html">Malicious Software</a>
+                <a href="web-security.html">Web Security & Vulnerabilities</a>
+                <a href="rev-engineering.html">Guest Lecture - Reverse Engineering</a>
+                <a href="pen-testing.html">Penetration Testing</a>
+                <a href="iot-cloud.html">IOT and Cloud Security</a>
+                <a href="mitre-attack.html">Guest Lecturer - MITRE ATT&CK</a>
+            </div>
+        </div>
+    </ul>
+</nav>
+</header> 
+<div class="content-wrapper">
+
+  <h1>Malicious Software — Week 04</h1>
+
+  <h2>What Is Malware?</h2>
+  <p>Malicious software (malware) is any harmful program designed to damage systems, steal data, or take control of devices. Malware can spread in different ways such as infected files, exploiting weaknesses, or tricking users.</p>
+
+  <h2>Main Types of Malware</h2>
+  <p>Malware can be grouped by how it spreads or what it does.</p>
+
+  <ul>
+    <li>Viruses - attach to files and spread when those files run</li>
+    <li>Worms - move across networks automatically without needing user action</li>
+    <li>Trojans - look like useful programs but secretly do harm</li>
+    <li>Bots - infected machines controlled remotely as part of a botnet</li>
+    <li>Spyware / keyloggers - steal information</li>
+    <li>Ransomware - locks or encrypts data for money</li>
+    <li>Backdoors - hidden ways for attackers to get in</li>
+    <li>Rootkits - hide malware so it cannot be easily detected</li>
+  </ul>
+
+  <h2>Propagation Methods</h2>
+  <p>Malware spreads in different ways, including:</p>
+
+  <ul>
+    <li>Infected files passed between computers</li>
+    <li>Taking advantage of vulnerabilities in software</li>
+    <li>Drive-by downloads from unsafe websites</li>
+    <li>Social engineering such as phishing or fake downloads</li>
+  </ul>
+
+  <h2>Viruses</h2>
+  <p>Viruses attach to existing programs or files. When the file runs, the virus spreads. Some viruses hide themselves by encrypting or changing their code to avoid detection.</p>
+
+  <h2>Worms</h2>
+  <p>Worms do not need a host file. They scan for other computers and spread automatically. They often cause network slowdowns because they generate a lot of traffic.</p>
+
+  <h2>Worm Scanning Strategies</h2>
+  <ul>
+    <li>Random scanning - tries random IP addresses</li>
+    <li>Hit list - spreads quickly using a pre-made target list</li>
+    <li>Topological - uses information from infected machines</li>
+    <li>Local subnet - looks for nearby devices on the same network</li>
+  </ul>
+
+
+  <h2>Spam and Social Engineering</h2>
+  <p>Spam emails can carry harmful attachments or links. Many phishing attacks use spam to trick users into downloading malware or giving away sensitive information.</p>
+
+  <h2>Trojan Horses</h2>
+  <p>These appear to be useful programs but contain hidden harmful code. They rely on users installing them voluntarily.</p>
+
+  <h2>Malware Payloads</h2>
+
+  <h3>System Damage</h3>
+  <p>Malware might delete files, corrupt data, display unwanted messages, or encrypt files for ransom.</p>
+
+  <h3>Attack Agent</h3>
+  <p>Some malware turns a computer into a bot that can be controlled remotely. Botnets can be used for DDoS attacks, sending spam, spreading malware, or stealing information.</p>
+
+  <h3>Information Theft</h3>
+  <p>Spyware, keyloggers, and similar tools collect passwords, personal details, and other sensitive data.</p>
+
+  <h3>Stealthing</h3>
+  <p>Backdoors and rootkits hide malware and allow attackers to access the system later without being noticed.</p>
+
+  <h2>Countermeasures</h2>
+
+  <h3>Prevention</h3>
+  <ul>
+    <li>Keep software updated to close vulnerabilities</li>
+    <li>Use proper access controls to limit what users can change</li>
+    <li>Educate users to avoid falling for phishing or malicious downloads</li>
+  </ul>
+
+  <h3>Detection and Removal</h3>
+  <p>Anti-malware tools scan systems for suspicious files or behaviour. Detection can happen at the host level or at the network level (e.g., email scanning, firewall scanning).</p>
+
+  <h3>Behaviour Blocking</h3>
+  <p>Some tools watch for harmful actions in real time and stop them before damage is done. These tools can still be risky because the malware runs briefly before being stopped.</p>
+
+  <h3>Worm Defences</h3>
+  <p>Worm protection includes monitoring network traffic, blocking suspicious scanning activity, and applying patches as soon as possible.</p>
+  <h2>Seminar Work</h2>
+  <img src="img/WK-4-SC.png" alt="">
+ <h3>What the Script Does</h3>
+  <p>This Python script scans a folder, calculates a SHA-256 hash for every file, and saves the results in a CSV file. A hash is like a digital fingerprint, so it helps check if files have been changed.</p>
+
+  <h3>How It Works</h3>
+  <p>The script first sets the folder to scan and the name of the CSV file it will create. It then uses a function to open each file, read it in chunks, and generate the SHA-256 hash.</p>
+
+  <h3>CSV Output</h3>
+  <p>For each file, the script writes three things into the CSV file:</p>
+  <ul>
+    <li>the file name</li>
+    <li>the SHA-256 hash</li>
+    <li>the current timestamp</li>
+  </ul>
+
+  <h3>Folder Scanning</h3>
+  <p>The script loops through every file in the folder, calculates its hash, and prints a message showing progress.</p>
+</div>  
+</body>
+</html>

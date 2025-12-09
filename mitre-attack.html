@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title> Week 9 - NSSec Portfolio </title>
+</head>
+<body>
+<header>
+    <a href="index.html"><img class= "logo" src="img/logo.png" alt=""></a>
+    <nav>
+        <ul class="navbar">
+        <li> <a href="index.html"> Home </a></li>
+        <li> <a href="profile.html"> Profile Activities </a></li>
+        <div class ="dropdown">
+            <button class="dropdown-button"> Course Content
+            </button>
+            <div class="dropdown-content">
+                <a href="introduction-to-computer-security.html">Introduction to Computer Security</a>
+                <a href="network-security-fundamentals.html">Network Security Fundamentals</a>
+                <a href="authentication.html">Authentication & Access Control</a>
+                <a href="malicious-software.html">Malicious Software</a>
+                <a href="web-security.html">Web Security & Vulnerabilities</a>
+                <a href="rev-engineering.html">Guest Lecture - Reverse Engineering</a>
+                <a href="pen-testing.html">Penetration Testing</a>
+                <a href="iot-cloud.html">IOT and Cloud Security</a>
+                <a href="mitre-attack.html">Guest Lecturer - MITRE ATT&CK</a>
+            </div>
+        </div>
+    </ul>
+</nav>
+</header> 
+<div class="content-wrapper">
+    <h1>MITRE ATT&CK - Week 09</h1>
+
+  <h2>Attackers vs Defenders</h2>
+  <p>Cyber security involves both defending and understanding how attackers think. Defenders focus on things like penetration testing, vulnerability management, intelligence, detection and incident response.</p>
+  <p>Attackers use social engineering, server attacks, website attacks, malware, and other methods to break into systems.</p>
+
+  <h2>Understanding Tactics, Techniques and Procedures (TTPs)</h2>
+  <p>Tactics describe why an attacker is doing something, such as gaining access or hiding. Techniques describe how they do it. Procedures are the specific steps they follow during the attack.</p>
+
+  <h2>The Attack Lifecycle</h2>
+  <ul>
+    <li>Reconnaissance: gathering information about the target</li>
+    <li>Initial Access: getting into the system</li>
+    <li>Privilege Escalation: gaining higher-level access</li>
+    <li>Persistence: staying inside the system long-term</li>
+    <li>Defence Evasion: trying not to be detected</li>
+    <li>Execution: running harmful scripts or tools</li>
+    <li>Discovery: exploring the network</li>
+    <li>Lateral Movement: moving between systems</li>
+    <li>Command and Control: communicating with the attacker's server</li>
+    <li>Exfiltration: stealing data</li>
+    <li>Impact: causing damage such as deleting or encrypting files</li>
+  </ul>
+
+  <h2>The MITRE ATT&CK Framework</h2>
+  <p>MITRE ATT&CK is a framework used to understand attacker behaviour. It lists common tactics and techniques used by cyber criminals. It helps organisations map attacks and improve their defences.</p>
+
+  <h2>Case Study: Marks & Spencer Ransomware Attack (2025)</h2>
+  <p>Marks & Spencer suffered a major ransomware attack in 2025. The attackers were part of a group known as Scattered Spider. The breach began in February 2025 and caused losses of around £300-500 million.</p>
+
+  <h2>Phase 1: Getting In and Moving Up</h2>
+  <p>The attackers targeted IT helpdesk workers with phishing messages. They used stolen login details to get into the company systems.</p>
+  <p>Inside the network, they searched for important accounts and discovered groups with high-level access. They added their stolen account into an admin group and exploited weaknesses in the VMware servers.</p>
+
+  <h2>Phase 2: Moving Through the System</h2>
+  <p>The attackers created remote access tools to stay inside the systems. They used these tools to move between servers and stay hidden from security software.</p>
+  <p>They began stealing data and sending it to external locations.</p>
+
+  <h2>Phase 3: Backup Destruction and Encryption</h2>
+  <p>The attackers deleted backups, snapshots and recovery points. Without backups, recovery became much harder.</p>
+  <p>They then deployed ransomware to encrypt the VMware servers, causing major disruption.</p>
+
+  <h2>The Impact on Marks & Spencer</h2>
+  <p>The attack caused major business problems including online sales being suspended for over a month, hiring freezes and large financial losses.</p>
+
+  <h2>Who Were the Attackers?</h2>
+  <p>The group Scattered Spider is known for social engineering and highly targeted attacks. One member, a 20-year-old from Florida, received a 10-year prison sentence and was ordered to repay millions. The group is linked to a wider criminal network involved in fraud, extortion and other crimes.</p>
+
+  <h2>Mapping the Attack</h2>
+  <p>The M&S breach can be mapped to the MITRE ATT&CK framework to better understand each stage of the attack. This helps organisations learn from real-world incidents and improve their defences.</p>
+
+
+</div>  
+</body>
+</html>

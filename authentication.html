@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title> Week 3 - NSSec </title>
+</head>
+<body>
+<header>
+    <a href="index.html"><img class= "logo" src="img/logo.png" alt=""></a>
+    <nav>
+        <ul class="navbar">
+        <li> <a href="index.html"> Home </a></li>
+        <li> <a href="profile.html"> Profile Activities </a></li>
+        <div class ="dropdown">
+            <button class="dropdown-button"> Course Content
+            </button>
+            <div class="dropdown-content">
+                <a href="introduction-to-computer-security.html">Introduction to Computer Security</a>
+                <a href="network-security-fundamentals.html">Network Security Fundamentals</a>
+                <a href="authentication.html">Authentication & Access Control</a>
+                <a href="malicious-software.html">Malicious Software</a>
+                <a href="web-security.html">Web Security & Vulnerabilities</a>
+                <a href="rev-engineering.html">Guest Lecture - Reverse Engineering</a>
+                <a href="pen-testing.html">Penetration Testing</a>
+                <a href="iot-cloud.html">IOT and Cloud Security</a>
+                <a href="mitre-attack.html">Guest Lecturer - MITRE ATT&CK</a>
+            </div>
+        </div>
+    </ul>
+</nav>
+</header> 
+<div class="content-wrapper">
+    <h1> Authenication and access control </h1>
+        <h2> Importance of authentication</h2>
+        <p> Authentication is important as it helps organisations protect systems, data, networks, websites and applications from attacks. Weak authentication makes it easier for an attacker to compromise, leading to an increased risk of data breach, installation of malware or noncompliance with regional or industry data privacy regulations.</p>
+
+        <h2>Authentication Operations</h2>
+        <p>Authentication has core operations, which breaks it down into 3 fundamental processes: Registration, Authentication and Recovery. Each stage forms part of an interconnected framework. Registration establishes a trusted foundation, authentication preserves security throughout routine access, and recovery safeguards continuity.</p>
+
+        <p> They must all work together, not against each other. For example, if recovery is too simple, then it can bypass or weaken strong authentication. If registration  fails to verify identity rigorusly, secure recovery becomes impossible. And if authentication is overly complet, users may adopt unsafe shortcuts that erode protection. Essentially, a cohesive authentication process is essential to ensure maximised security.</p>
+
+        <h2>Passwords</h2>
+        <p>Passwords are still used as they are convenient and compatible across multiple systems. Users understand them and they dont require extra hardware</p>
+        <h3> Threats to passwords </h3>
+        <p>Brute Force and hash cracking generate millions of password combinations. Online brute force triggers alerts and is visible, whilst offline cracking sees attackers stealing hashed passwords and cracking them privately.</p>
+        <p>Phishing, keylogging and sniffing are methods of stealing password. Phishing tricks users into revealing passowrds. Keyloggers, which can be both hardware and software records keystrokes, which tells an attacker exactly what you type. Sniffers intercept passwords on insecure networks.</p>
+        <p>Social engineering is the use of public, personal information (like a victim's job, hobbies, date of birth) to impersonate or guess passwords.</p>
+        <p>Password reuse is common, amounting for 57% of internet users. This enables credential stuffing; one breach elsewhere leads a hacker to having access to multiple accounts.</p>
+        <h3>Preventing password threats.</h3>
+        <p>Password Hashing stores passwords as hashes, never plaintext. It uses strong algorithms like Argon2 or bcrypt. The slower the hashing, the harder it is to hash. However there is a tradeoff, being time taken for users.</p>
+        <p>Salt and Pepper are used to alter hashes, as some softwares can depict passwords directly from hashes. Salt is unique per user, and is assigned within the password. This prevents rainbow table attacks. Pepper is a secret value stored seperately, to add an extra layer.</p>
+        <p>Monitoring and detection is another method that can be utilised to prevent threats to passwords. Logging and analysing unusual login patterns, IPs from blocklists can prevent unauthorised access if treated promptly and correctly.</p>
+
+        <h2>Two Factor Authentication (2FA)</h2>
+        <p> 2FA can require two of three factors: Something you know (password), Something you have (device/token) or something you are (biometric). Common 2FA methods are SMS codes, TOTP apps (Microsoft Authenticator, Authy), Push notifications, Hardware Tokens and more recently Face ID.</p>
+        <p>The benifits of this is it prevents attacks that rely solely on stolen passwords. On the financial side, it is low cost and easy to deploy. However, there is downside. Phishing kits can steal both passwords and one time passwords. Also, sim swapping undermines SMS 2FA.</p>
+        <h2>Seminar Work</h2>
+        <img src="img/WK-3.png" alt="">
+        <p>This seminar material demonstrates password hashing using insecure hashing (MD5, SHA-256), secure hashing (bcrypt) and hashing against verification.</p>
+        <p>It asks the user to enter a password twice, and uses bcrypt to verify whether the second entry matches the hashed password.</p>
+
+</div> 
+</body>
+</html>

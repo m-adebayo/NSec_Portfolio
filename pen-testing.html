@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title> Week 7 - NSSec </title>
+</head>
+<body>
+<header>
+    <a href="index.html"><img class= "logo" src="img/logo.png" alt=""></a>
+    <nav>
+        <ul class="navbar">
+        <li> <a href="index.html"> Home </a></li>
+        <li> <a href="profile.html"> Profile Activities </a></li>
+        <div class ="dropdown">
+            <button class="dropdown-button"> Course Content
+            </button>
+            <div class="dropdown-content">
+                <a href="introduction-to-computer-security.html">Introduction to Computer Security</a>
+                <a href="network-security-fundamentals.html">Network Security Fundamentals</a>
+                <a href="authentication.html">Authentication & Access Control</a>
+                <a href="malicious-software.html">Malicious Software</a>
+                <a href="web-security.html">Web Security & Vulnerabilities</a>
+                <a href="rev-engineering.html">Guest Lecture - Reverse Engineering</a>
+                <a href="pen-testing.html">Penetration Testing</a>
+                <a href="iot-cloud.html">IOT and Cloud Security</a>                
+                <a href="mitre-attack.html">Guest Lecturer - MITRE ATT&CK</a>
+            </div>
+        </div>
+    </ul>
+</nav>
+</header> 
+<div class="content-wrapper">
+    <h1>Penetration Testing — Week 07</h1>
+    <h2>What is Penetration Testing?</h2>
+        <p>Penetration testing is a method of checking how secure a system is by safely attempting to break into it. Testers use similar tools and techniques to real attackers, but in a controlled and authorised way.</p>
+        <p>The goal is to simulate real attacks so organisations can see how well their defences work.</p>
+        <p>Penetration testing is mainly used to confirm whether your normal security processes are working. It is not meant to be the only way you find vulnerabilities, but instead acts like a quality check for your existing security work.</p>
+
+    <h2>What Pen Tests Can Tell You</h2>
+        <p> Pen tests usually confirm known problems and sometimes reveal a few hidden ones. The main value is improving your internal processes.</p>
+        <p>Pen tests identify technical risks, configuration issues, and known vulnerabilities on systems that are in scope. Results only show your security at the moment the test is performed.</p>
+
+    <h2>Different Test Conditions</h2>
+        <p>Pen tests can change depending on the tools used, which systems are being tested, how much information the testers are given, and whether staff know the test is happening.</p>
+
+    <h2>Black Box vs White Box Testing</h2>
+        <p>Black Box (Opaque): Testers know very little about the system. This simulates an outside attacker.</p>
+        <p>White Box (Transparent): Testers have full knowledge of the system. This allows a deeper and more complete test.</p>
+
+    <h2>Types of Penetration Tests</h2>
+        <p>1. Software Testing: Checks custom or web applications for coding mistakes or weaknesses.</p>
+        <p>2. Scenario-Based Tests: Looks at realistic situations, like a lost laptop or someone plugging in an unknown device.</p>
+        <p>3. Detection and Response Testing: Tests not only vulnerabilities but also how well the organisation notices and responds to an attack.</p>
+
+    <h2>Why Scoping Matters</h2>
+        <p>Before testing begins, it is important to clearly define what will be tested, how it will be tested, what the goals are, and what the limits are. Poor scoping leads to poor results.</p>
+
+    <h2>During the Testing Phase</h2>
+        <p>Testers try various techniques to break into the system while documenting everything they find. Serious issues may be reported immediately, so communication must stay open.</p>
+
+    <h2>Reporting</h2>
+        <p>After the test, you receive a report showing the findings, their severity, how they were discovered, and how to fix them. Each issue is rated based on how easy it is to exploit and how much impact it would have.</p>
+
+    <h2>Understanding Severity</h2>
+        <p>Severity ratings depend on factors like ease of attack, potential damage, and how valuable the target is. Your organisation may judge risk differently based on your own context.</p>
+
+    <h2>Follow-Up</h2>
+        <p>Your internal team should review every finding, compare it with what they already knew, and decide the best way to fix or reduce the risk. The organisation is responsible for making risk decisions, not the testers.</p>
+
+    <h2>Improving Processes</h2>
+        <p>If testers find something you didn't know about, it usually means there is a gap in your internal security process. You should update your procedures so similar issues are detected earlier next time.</p>
+
+    <h2>Solutions and Fixes</h2>
+        <p>Fixing a vulnerability doesn't always mean installing a patch. Sometimes it is better to remove a feature, isolate a system, increase monitoring, or add access controls.</p>
+
+    <h2>Pen Testing in the Bigger Picture</h2>
+        <p>Penetration testing supports other security work but does not replace everyday tasks like vulnerability scanning, monitoring, and patching. It is one part of a larger security strategy.</p>
+
+    <h2>Testing Methodology Basics</h2>
+        <p>The main stages of a penetration test are:</p>
+        <ul>
+            <li>Reconnaissance — gathering information</li>
+            <li>Scanning and enumeration — finding open ports and services</li>
+            <li>Vulnerability assessment — checking for weaknesses</li>
+            <li>Exploitation — trying to use those weaknesses</li>
+            <li>Post-exploitation — seeing what access is possible</li>
+            <li>Reporting — documenting results</li>
+        </ul>
+
+    <h2>Legal and Ethical Rules</h2>
+        <p>You must always have written permission before performing a penetration test. Testing without permission is illegal. Sensitive data discovered during a test must be handled carefully.</p>
+
+    <h2>Seminar Work</h2>
+    <img src="img/WK-7-1.png" alt="">
+    <p>The first script gathers basic public information about a domain name. It looks up the domain's IP address and then retrieves general details about that IP, such as the organisation and country it belongs to.</p>
+
+    <h3>IP Address Lookup</h3>
+    <p>The script uses a DNS lookup to convert the domain name into an IP address. This is a normal, low-risk operation that simply asks the internet which server the domain points to.</p>
+
+    <h3>Public Info Retrieval</h3>
+    <p>After finding the IP, the script calls a free API to get publicly available information. This includes things like the organisation that owns the IP and the city or country it is registered in.</p>
+
+<img src="img/WK-7-2.png" alt="">
+    <p>The nwxt script performs a simple form of black box reconnaissance on a website. It sends a safe HTTP HEAD request to the target URL and collects basic information from the response headers.</p>
+
+  <h3>HEAD Request</h3>
+  <p>The script sends a HEAD request, which asks the server for metadata only. It does not request the full webpage, making it a low-impact and safe method of gathering public information.</p>
+
+  <h3>Extracting Server Details</h3>
+  <p>From the response headers, the script prints the server type and the content type if the website chooses to reveal them. This can give clues about what technology the site is running on.</p>
+
+  <img src="img/WK-7-3.png" alt="">
+  <p>Finally, this script uses the Python Nmap library to perform a basic port scan on a host. It is designed for learning and for scanning systems you own or have permission to test.</p>
+
+  <h2>What the Script Does</h2>
+  <p>The script runs an Nmap scan on the target machine and checks which ports in the selected range are open. It also attempts to identify the services running on those ports.</p>
+
+  <h2>Version Detection</h2>
+  <p>The scan uses the <code>-sV</code> option, which asks Nmap to collect information about service versions. This can help understand what software is running on an open port.</p>
+
+  <h2>Reading the Scan Results</h2>
+  <p>For each host found, the script prints:</p>
+  <ul>
+    <li>the host address and hostname</li>
+    <li>the state of the host (up or down)</li>
+    <li>the network protocols detected</li>
+    <li>open ports and the service names associated</li>
+  </ul>
+</div> 
+</body>
+</html>
